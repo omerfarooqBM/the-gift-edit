@@ -39,6 +39,10 @@ article h1 { font-size:clamp(1.9rem,5vw,2.8rem); line-height:1.12; text-align:ce
 .option h2 { font-family:Georgia,'Times New Roman',serif; font-size:1.3rem; margin:0 0 4px; }
 .option p { margin:0 0 12px; color:#4a423b; }
 .option .btn { display:inline-block; }
+.option h3 { font-size:1rem; margin:16px 0 6px; }
+.option .hint { font-size:.9rem; color:var(--muted); }
+.steps { margin:0 0 16px; padding-left:1.4em; color:#4a423b; }
+.steps li { margin:5px 0; }
 .copy-row { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; margin:12px 0 0; }
 .copy-row span { flex-basis:100%; font-size:.9rem; color:var(--muted); }
 .copy-row code { font-family:Consolas,'Courier New',monospace; font-size:.92rem; background:var(--tint); padding:6px 10px; border-radius:8px; overflow-wrap:anywhere; }
@@ -49,6 +53,8 @@ article h1 { font-size:clamp(1.9rem,5vw,2.8rem); line-height:1.12; text-align:ce
 .coin-body svg { flex:none; width:176px; height:176px; border:1px solid var(--line); border-radius:10px; }
 .coin-info { flex:1 1 240px; min-width:0; }
 .coin-info p { margin:0; }
+.coin-info p + p { margin-top:8px; }
+.coin + .hint { margin:0; padding-top:14px; border-top:1px solid var(--line); }
 .coin .status { margin-top:14px; font-size:.92rem; color:var(--muted); }
 .coin .status.watching::before { content:''; display:inline-block; width:8px; height:8px; margin-right:8px; border-radius:50%; background:var(--accent2); animation:pulse 1.4s ease-in-out infinite; }
 .coin .status.thanks { padding:12px 14px; border-radius:12px; background:#e5f3e8; color:#1d5b2f; font-weight:600; animation:pop .35s ease-out; }
